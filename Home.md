@@ -13,3 +13,6 @@ export LD_LIBRARY_PATH=/usr/local/cuda-9.1/lib64\{LD_LIBRARY_PATH:+:${LD_LIBRARY
 # ZED SDK & opencv installation 
 
 * https://docs.stereolabs.com/overview/getting-started/installation/
+# ZED camera check 
+    cd /usr/local/zed/tools/
+    ./ZED Diagnostics
