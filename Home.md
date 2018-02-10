@@ -17,5 +17,7 @@ export LD_LIBRARY_PATH=/usr/local/cuda-9.1/lib64\{LD_LIBRARY_PATH:+:${LD_LIBRARY
     cd /usr/local/zed/tools/
     ./ZED Diagnostics
 # ZED ros wrapper 
-compressed image transport - JPEH ~~ error : 
+compressed image transport - JPEG ~~ error : 
+zed_camera launch file - openni mode =1  
+
 
