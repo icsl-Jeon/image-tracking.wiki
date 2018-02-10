@@ -20,4 +20,9 @@ export LD_LIBRARY_PATH=/usr/local/cuda-9.1/lib64\{LD_LIBRARY_PATH:+:${LD_LIBRARY
 compressed image transport - JPEG ~~ error : 
 zed_camera launch file - openni mode =1  
 
-
+# caffe installation 
+* hdf5 error: modify Makefile.config as below 
+```
++INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
++LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/
+```
