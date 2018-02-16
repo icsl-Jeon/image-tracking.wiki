@@ -95,3 +95,11 @@ then, wrap with this node
     </node>
 
 ```
+
+
+# Create octomap
+```
+sudo apt-get install ros-kinetic-octomap ros-kinetic-octomap-mapping
+rosdep install octomap_mapping
+rosmake octomap_mapping
+```
