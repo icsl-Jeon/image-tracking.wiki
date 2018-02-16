@@ -69,14 +69,14 @@ int main(int argc, char** argv) {
 }
 ```
 
-** if we want to publish desired position we use trajectory msgs. **
+**if we want to publish desired position we use trajectory msgs.**
 
 ```cpp
   ros::Publisher trajectory_pub =
       nh.advertise<trajectory_msgs::MultiDOFJointTrajectory>(
           mav_msgs::default_topics::COMMAND_TRAJECTORY, 10);
 ```
-** we put the desired vectors to trajectory_msg like this ** 
+**we put the desired vectors to trajectory_msg like this** 
 
 ```cpp
   trajectory_msgs::MultiDOFJointTrajectory trajectory_msg;
