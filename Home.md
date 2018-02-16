@@ -1,8 +1,9 @@
 Welcome to the image-tracking wiki!
-# prerequisite
+# Camera
+## prerequisite
 to use camera ZED we need to install cuda and nvidia driver
-here, cuda=9.1 nvidia=390 opencv=3.1 sdk=2.3
-## installation
+here, cuda=8.0 nvidia=390 opencv=3.1 sdk=2.2
+### installation
 * nvidia driver : http://www.linuxandubuntu.com/home/how-to-install-latest-nvidia-drivers-in-linux
 * cuda : just get run file 
 * after installation of cuda in bashrc
@@ -10,19 +11,50 @@ here, cuda=9.1 nvidia=390 opencv=3.1 sdk=2.3
 export PATH=/usr/local/cuda-9.1/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-9.1/lib64\{LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 ```
-# ZED SDK & opencv installation 
+## ZED SDK & opencv installation 
 
 * https://docs.stereolabs.com/overview/getting-started/installation/
-# ZED camera check 
+## ZED camera check 
     cd /usr/local/zed/tools/
     ./ZED Diagnostics
-# ZED ros wrapper 
+## ZED ros wrapper 
 compressed image transport - JPEG ~~ error : 
 zed_camera launch file - openni mode =1  
 
-# caffe installation 
+### caffe installation 
 * hdf5 error: modify Makefile.config as below 
 ```
 +INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
 +LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/
+```
+# simulator 
+## px4 
+refer:
+https://learn.subak.io/px4-workbook/px4-mavros.html
+### installation 
+https://dev.px4.io/kr/setup/dev_env_linux.html
+and download "ubuntu_sim_ros_gazebo.sh". this bash file includes all dependencies and packages.
+after installation ~/src/Firmware is created. 
+
+* loading UAV and SITL (software in the loop): 
+```
+cd ~/src/Firmware
+make posix_sitl_default gazebo
+```
+
+* connect them with ros communication 
+```
+roscd mavros 
+vim ./launch/px4.launch
+```
+fcu_url!! we can modify 
+try: 
+<arg name="fcu_url" default="udp://:14540@127.0.0.1:14557" />
+```
+roslaunch mavros px4.launch 
+```
+if UAS error occurs: 
+```
+roscd mavros/scripts
+sudo ./install_geographiclib_datasets.sh
 ```
