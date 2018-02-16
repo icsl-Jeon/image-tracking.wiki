@@ -31,6 +31,8 @@ zed_camera launch file - openni mode =1
 ## px4 
 refer:
 https://learn.subak.io/px4-workbook/px4-mavros.html
+or this is the best 
+https://github.com/ethz-asl/rotors_simulator
 ### installation 
 https://dev.px4.io/kr/setup/dev_env_linux.html
 and download "ubuntu_sim_ros_gazebo.sh". this bash file includes all dependencies and packages.
