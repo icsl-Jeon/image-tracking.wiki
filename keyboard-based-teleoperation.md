@@ -44,3 +44,9 @@ if __name__=='__main__':
 ### key map 
 w=119 a=97 s=115 d=100
 i=105 j=106 k=107 l=108
+
+# tele-operation 
+**Synopsis**
+* teleop node 
+getch => publish waypoint 
+* control node
