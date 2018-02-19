@@ -1,0 +1,37 @@
+**Installation**
+```
+sudo apt-get install ros-indigo-octomap ros-indigo-octomap-mapping
+rosdep install octomap_mapping
+rosmake octomap_mapping
+```
+**in CMakeLists.txt of our package** 
+
+```
+find_package(octomap REQUIRED)
+include_directories(${OCTOMAP_INCLUDE_DIRS})
+link_libraries(${OCTOMAP_LIBRARIES})
+```
+**in package.xml**
+```
+<build_depend>octomap</build_depend>
+<run_depend>octomap</run_depend>
+```
+**then let's modify octomap_server octomap_tracking_server.launch** 
+```
+<param name="frame_id" type="string" value="map" />
+...
+<!--remap from="cloud_in" to="/rgbdslam/batch_clouds" /-->
+```
+**to**
+```
+<param name="frame_id" type="string" value="world" />
+...
+<remap from="cloud_in" to="/firefly/vi_sensor/camera_depth/depth/points" />
+```
+**then run the command** 
+```
+roslaunch rotors_gazebo mav_hovering_example_with_vi_sensor.launch  mav_name:=firefly
+rviz
+roslaunch octomap_server octomap_tracking_server.launch
+```
+
