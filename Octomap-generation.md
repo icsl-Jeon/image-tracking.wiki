@@ -38,4 +38,7 @@ roslaunch octomap_server octomap_tracking_server.launch
 https://github.com/OctoMap/octomap_mapping/tree/kinetic-devel/octomap_server/src
 
 # Octomap retrieve 
+**octomap filter implementation**
 https://github.com/lorenzoriano/octomap_filters.git
+**refer also**
+https://github.com/introlab/rtabmap_ros/issues/193
