@@ -58,8 +58,46 @@ OcTreeNode* n = octree.search(x,y,z);
  std::cout << "Value: " << n->getValue() << "\n";
  }
 ```
+Code example 
+```
+#include <ros/ros.h>
+#include <sensor_msgs/PointCloud2.h> 
+#include<stdio.h>
+#include <octomap/octomap.h>
+#include <octomap/OcTree.h>
+#include<octomap/OcTreeBase.h>
+using namespace std;
+using namespace octomap;
+double v=0;
+
+int main( int argc, char** argv )
+
+{
+  //initialize the node
+
+ros::init(argc, argv, "volume_calc");
+ros::NodeHandle node;
+
+AbstractOcTree* tree = AbstractOcTree::read("/home/metal/fuerte_workspace/sandbox/volume_eval/sample.ot");
+OcTree* octree = dynamic_cast<OcTree*>(tree);
+
+     for(OcTree::leaf_iterator it = octree->begin_leafs(),
+       end=octree->end_leafs(); it!= end; ++it)
+{
+  //manipulate node, e.g.:
+  std::cout << "Node center: " << it.getCoordinate() << std::endl;
+  std::cout << "Node size: " << it.getSize() << std::endl;
+  std::cout << "Node value: " << it->getValue() << std::endl;
+  v=v+(pow(it.getSize(),3));
+}
+
+std::cout<<"VOLUME::::"<<v<<endl;
+exit(0);
 
 
+  return 0;
+}//main
+```
 **octomap filter implementation**
 https://github.com/lorenzoriano/octomap_filters.git
 
