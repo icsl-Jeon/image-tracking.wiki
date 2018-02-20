@@ -112,3 +112,13 @@ https://github.com/lorenzoriano/octomap_filters.git
 
 **refer also**
 https://github.com/introlab/rtabmap_ros/issues/193
+## Octovis Usage
+### installation(its not a ros-dependent package)
+```
+sudo apt-get install ros-kinetic-octovis 
+```
+### usage 
+```
+octovis ~/filename.bt
+```
+
