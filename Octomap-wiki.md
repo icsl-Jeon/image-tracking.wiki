@@ -39,7 +39,9 @@ https://github.com/OctoMap/octomap_mapping/tree/kinetic-devel/octomap_server/src
 
 ## Octomap save 
 ```
-octomap_saver mapfile.bt //to request a compressed binary octomap via service call and save it to mapfile.bt. octomap_saver -f mapfile.ot // to request a full probability octomap 
+rosrun octomap_server octomap_saver mapfile.bt //to request a compressed binary octomap via service call and save it to mapfile.bt. 
+
+rosrun octomap_server octomap_saver -f mapfile.ot // to request a full probability octomap 
 ```
 
 
