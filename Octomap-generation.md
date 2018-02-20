@@ -38,7 +38,30 @@ roslaunch octomap_server octomap_tracking_server.launch
 https://github.com/OctoMap/octomap_mapping/tree/kinetic-devel/octomap_server/src
 
 # Octomap retrieve 
+basically, octomap msg is some serialized information about "octree". the msg cannot be used directly.
+it needs to be **deserialized** using : 
+```cpp
+AbstractOcTree* tree = octomap_msgs::msgToMap(map_msg);
+ OcTree octree* = dynamic_cast<OcTree*>(tree);
+ if (octree){ // can be NULL
+ ...
+ }
+```
+then we can make query like 
+```
+octree.castRay(...)
+```
+or 
+```
+OcTreeNode* n = octree.search(x,y,z);
+ if (n){
+ std::cout << "Value: " << n->getValue() << "\n";
+ }
+```
+
+
 **octomap filter implementation**
 https://github.com/lorenzoriano/octomap_filters.git
+
 **refer also**
 https://github.com/introlab/rtabmap_ros/issues/193
