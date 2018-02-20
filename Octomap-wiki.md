@@ -1,4 +1,4 @@
-**Installation**
+## Installation ##
 ```
 sudo apt-get install ros-indigo-octomap ros-indigo-octomap-mapping
 rosdep install octomap_mapping
