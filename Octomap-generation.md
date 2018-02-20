@@ -51,6 +51,7 @@ then we can make query like
 ```
 octree.castRay(...)
 ```
+castRay details(https://docs.ros.org/api/octomap/html/classoctomap_1_1OccupancyOcTreeBase.html#a22956f418e0a63ec3dfb4821f5300a25)
 or 
 ```
 OcTreeNode* n = octree.search(x,y,z);
