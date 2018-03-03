@@ -46,6 +46,7 @@ rosrun octomap_server octomap_saver -f mapfile.ot // to request a full probabili
 
 
 # Octomap retrieve 
+## from msg
 basically, octomap msg is some serialized information about "octree". the msg cannot be used directly.
 it needs to be **deserialized** using : 
 ```cpp
@@ -107,11 +108,31 @@ exit(0);
   return 0;
 }//main
 ```
+
+
+## iterating in some given box
+```cpp
+ bool OctomapServer::clearBBXSrv(BBXSrv::Request& req, BBXSrv::Response& resp){
+     point3d min = pointMsgToOctomap(req.min);
+     point3d max = pointMsgToOctomap(req.max);
+   
+     double thresMin = m_octree->getClampingThresMin();
+     for(OcTreeT::leaf_bbx_iterator it = m_octree->begin_leafs_bbx(min,max),
+         end=m_octree->end_leafs_bbx(); it!= end; ++it){
+   
+       it->setLogOdds(octomap::logodds(thresMin));
+       //                  m_octree->updateNode(it.getKey(), -6.0f);
+
+```
+
 **octomap filter implementation**
 https://github.com/lorenzoriano/octomap_filters.git
 
 **refer also**
 https://github.com/introlab/rtabmap_ros/issues/193
+
+
+
 ## Octovis Usage
 ### installation(its not a ros-dependent package)
 ```
