@@ -69,7 +69,7 @@ OcTreeNode* n = octree.search(x,y,z);
  }
 ```
 Code example 
-```
+```cpp
 #include <ros/ros.h>
 #include <sensor_msgs/PointCloud2.h> 
 #include<stdio.h>
