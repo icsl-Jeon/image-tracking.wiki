@@ -121,7 +121,9 @@ exit(0);
          end=m_octree->end_leafs_bbx(); it!= end; ++it){
    
        it->setLogOdds(octomap::logodds(thresMin));
-       //                  m_octree->updateNode(it.getKey(), -6.0f);
+       
+       m_octree->updateInnerOccupancy();
+
 
 ```
 
