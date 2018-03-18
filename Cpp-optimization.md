@@ -6,5 +6,5 @@ http://roboptim.net/getting-started.html
 only bounded constraint case can be solved
 http://ceres-solver.org/features.html
 
-#Opt++
+# Opt++
 can be used in general nonlinear case 
