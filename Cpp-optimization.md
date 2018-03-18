@@ -9,3 +9,8 @@ http://ceres-solver.org/features.html
 # Opt++
 https://software.sandia.gov/opt++/opt++2.4_doc/html/SetUp.html
 can be used in general nonlinear case 
+
+# Ipopt
+```
+sudo apt-get install coinor-libipopt-dev
+```
