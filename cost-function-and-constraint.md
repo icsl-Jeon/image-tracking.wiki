@@ -13,6 +13,7 @@ cons: 1. finding box in binary matrix ... very inflexible?
 
 ### method2 
 signed distance transform -> interpolation or B-spline surface 
+B-spline:https://en.wikipedia.org/wiki/B-spline
 pros: 1. no approximation needed. can exploit cast result as it is. 
       2. B-spline can be a constraint function ... so better to study. 
 cons: optimization on piece wise? B spline curve  
