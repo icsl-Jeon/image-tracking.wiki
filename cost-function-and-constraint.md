@@ -20,3 +20,18 @@ pros: 1. no approximation needed. can exploit cast result as it is.
       2. B-spline can be a constraint function ... so better to study. 
 cons: optimization on piece wise? B spline curve  
   
+
+
+# hard constraint 
+
+## B-spline surface 
+
+### tutorial on B-spline curve 
+
+Ch2
+http://www.uio.no/studier/emner/matnat/ifi/INF-MAT5340/v05/undervisningsmateriale/kap2-new.pdf
+
+
+### B spline surface practical 
+http://www.cgl.uwaterloo.ca/ecdfourq/courses/cs779/project.html
+ 
