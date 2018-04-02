@@ -38,3 +38,7 @@ http://www.cgl.uwaterloo.ca/ecdfourq/courses/cs779/project.html
 ### B spline tool box 
 
 https://github.com/lasote/multivariate-splines
+
+toolbox guide 
+
+https://github.com/bgrimstad/splinter/blob/master/docs/cpp_interface.md
