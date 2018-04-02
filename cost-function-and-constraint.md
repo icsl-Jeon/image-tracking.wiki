@@ -35,3 +35,6 @@ http://www.uio.no/studier/emner/matnat/ifi/INF-MAT5340/v05/undervisningsmaterial
 ### B spline surface practical 
 http://www.cgl.uwaterloo.ca/ecdfourq/courses/cs779/project.html
  
+### B spline tool box 
+
+https://github.com/lasote/multivariate-splines
