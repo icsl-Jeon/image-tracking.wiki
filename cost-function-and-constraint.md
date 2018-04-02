@@ -42,3 +42,5 @@ https://github.com/lasote/multivariate-splines
 toolbox guide 
 
 https://github.com/bgrimstad/splinter/blob/master/docs/cpp_interface.md
+
+if we **make install** , default install goes to /usr/local/include for headers and /usr/local/lib for lib files. so link "splinter-static-3-0" to project 
