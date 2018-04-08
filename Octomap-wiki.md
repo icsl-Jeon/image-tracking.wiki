@@ -1,3 +1,29 @@
+# Octomap Basics
+octomap support occupancy value (clamped probability value in [minThres,maxThres]) / LogOdd (some log operation to prob) for **known** 
+if the occupancy value is bigger than 0.5, then it is labeled as occupied. 
+
+```
+for(OcTree::leaf_bbx_iterator it=octree->begin_leafs_bbx(bb_lower,bb_upper);
+        it!=octree->end_leafs_bbx();it++){
+
+            count++;
+            if (it->getOccupancy()>0.4 && it->getOccupancy()<0.6) {
+                unknown_count++;
+                // basically L(n)>0.5 -> occupied
+                std::cout<< it->getOccupancy() <<std::endl;
+                std::cout<<octree->isNodeOccupied(*it)<<std::endl;
+
+            }
+    }
+```
+for unknown node, we cannot access iterator. we access then with 
+
+```
+    point3d_list unknown_cells;
+    // normally max_depth is 16
+    octree->getUnknownLeafCenters(unknown_cells,bb_lower,bb_upper,16);
+```
+
 ## Installation ##
 ```
 sudo apt-get install ros-indigo-octomap ros-indigo-octomap-mapping
