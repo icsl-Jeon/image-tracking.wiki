@@ -145,3 +145,15 @@ sudo apt-get install ros-kinetic-octovis
 octovis ~/filename.bt
 ```
 
+## Stand alone test in c++ 
+
+### CMake Settings
+```
+set(octomap_DIR /opt/ros/kinetic/share/octomap)
+find_package(octomap REQUIRED)
+include_directories(${OCTOMAP_INCLUDE_DIRS})
+include_directories(/opt/ros/kinetic/include)
+
+add_executable(CLion main.cpp )
+target_link_libraries(CLion ${OCTOMAP_LIBRARIES})
+```
