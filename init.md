@@ -2,7 +2,7 @@ Welcome to the image-tracking wiki!
 # Camera
 ## prerequisite
 to use camera ZED we need to install cuda and nvidia driver
-here, cuda=8.0 nvidia=390 opencv=3.1 sdk=2.2
+here, cuda=9.1 nvidia=390 opencv=3.1 sdk=2.4.1 
 ### installation
 * nvidia driver : http://www.linuxandubuntu.com/home/how-to-install-latest-nvidia-drivers-in-linux
 * cuda : just get run file 
