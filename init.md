@@ -6,6 +6,8 @@ here, cuda=9.1 nvidia=390 opencv=3.1 sdk=2.4.1
 ### installation
 * nvidia driver : http://www.linuxandubuntu.com/home/how-to-install-latest-nvidia-drivers-in-linux
 * cuda : just get run file (if we do not make symbolic link, CMakeList fails.)
+
+    sudo ln -s /usr/local/cuda-7.0 /usr/local/cuda
 * after installation of cuda in bashrc
 ```
 export PATH=/usr/local/cuda-9.1/bin${PATH:+:${PATH}}
