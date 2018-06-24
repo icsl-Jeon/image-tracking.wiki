@@ -19,6 +19,10 @@ export LD_LIBRARY_PATH=/usr/local/cuda-9.1/lib64\{LD_LIBRARY_PATH:+:${LD_LIBRARY
 ## ZED camera check 
     cd /usr/local/zed/tools/
     ./ZED Diagnostics
+
+## ZED with opencv
+https://github.com/stereolabs/zed-opencv/blob/master/src/main.cpp
+
 ## ZED ros wrapper 
 compressed image transport - JPEG ~~ error : 
 zed_camera launch file - openni mode =1  
