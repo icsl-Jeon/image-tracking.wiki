@@ -1,4 +1,11 @@
 Welcome to the image-tracking wiki!
+# KCF tracker 
+
+https://docs.opencv.org/3.1.0/d2/d0a/tutorial_introduction_to_tracker.html
+
+
+
+
 # Camera
 ## prerequisite
 to use camera ZED we need to install cuda and nvidia driver
