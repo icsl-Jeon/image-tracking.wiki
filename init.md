@@ -40,7 +40,7 @@ zed_camera launch file - openni mode =1
 ## ZED with octomap 
 
 ### firstly we need to deal with point cloud library 
-
+https://github.com/stereolabs/zed-pcl/blob/master/src/main.cpp
 
 
 ### caffe installation 
