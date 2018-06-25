@@ -32,8 +32,16 @@ https://docs.stereolabs.com/overview/video/using-video/
 https://github.com/stereolabs/zed-opencv/blob/master/src/main.cpp
 
 ## ZED ros wrapper 
+
 compressed image transport - JPEG ~~ error : 
 zed_camera launch file - openni mode =1  
+* However,, this cannot be integrated with KCF. I think I have to write a node myself 
+
+## ZED with octomap 
+
+### firstly we need to deal with point cloud library 
+
+
 
 ### caffe installation 
 * hdf5 error: modify Makefile.config as below 
