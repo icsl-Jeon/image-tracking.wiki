@@ -82,6 +82,11 @@ AbstractOcTree* tree = octomap_msgs::msgToMap(map_msg);
  ...
  }
 ```
+Here we highly recommend to delete the octree pointer at the end of this callback function as octomap::msgToMap create new Tree object.
+we have to access and delete
+ 
+
+
 then we can make query like 
 ```
 octree.castRay(...)
