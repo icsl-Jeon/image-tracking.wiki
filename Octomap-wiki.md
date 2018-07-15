@@ -2,6 +2,8 @@
 octomap support occupancy value (clamped probability value in [minThres,maxThres]) / LogOdd (some log operation to prob) for **known** 
 if the occupancy value is bigger than 0.5, then it is labeled as occupied. 
 
+https://github.com/ethz-asl/volumetric_mapping
+
 ```
 for(OcTree::leaf_bbx_iterator it=octree->begin_leafs_bbx(bb_lower,bb_upper);
         it!=octree->end_leafs_bbx();it++){
